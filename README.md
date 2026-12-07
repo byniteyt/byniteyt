@@ -15,17 +15,25 @@
 <h1 align="center">Get in Touch! 📬</h1>
 <Br>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288/">
-    <img src="https://img.shields.io/badge/asier--martin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="margin-right:5px;">
-  </a>
-  <a href="https://discord.com/users/839583595923898390">
-    <img src="https://img.shields.io/badge/ByNiteYT-5865F2?style=for-the-badge&logo=discord&logoColor=white" style="margin-right:5px;">
-  </a>
-  <a href="mailto:asiermartincaballero900@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288/">
+        <img src="https://img.shields.io/badge/asier--martin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://discord.com/users/839583595923898390">
+        <img src="https://img.shields.io/badge/ByNiteYT-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="mailto:asiermartincaballero900@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+      </a>
+    </td>
+  </tr>
+</table>
   <!-- 
 <p align="center">
 <a href="https://www.linkedin.com/in/arya-manjaramkar" target="blank"><img align="center" src="https://img.shields.io/badge/Arya Manjaramkar-0077B5?style=for-the-badge&logo=discord&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  
