@@ -49,8 +49,7 @@
 <Br>
 <h1 align="center">Some of my Projects! 🎨</h1>
 <Br>
-  
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=byniteyt&repo=Dreamwalker-A-card_astrophic-journey)](https://github.com/Aryagm/California_Housing_Prices)
+[![Dreamwalker](https://github-readme-stats.vercel.app/api/pin/?username=byniteyt&repo=Dreamwalker-A-card_astrophic-journey&theme=tokyonight)](https://github.com/byniteyt/Dreamwalker-A-card_astrophic-journey)
  <!-- -->
 <Br>
 <hr>
