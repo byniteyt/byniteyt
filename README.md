@@ -14,7 +14,18 @@
 <Br>
 <h1 align="center">Get in Touch! 📬</h1>
 <Br>
-<a href="https://www.linkedin.com/in/arya-manjaramkar" target="blank"><img align="center" src="https://img.shields.io/badge/Arya Manjaramkar-0077B5?style=for-the-badge&logo=discord&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288/">
+    <img src="https://img.shields.io/badge/asier--martin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="margin-right:5px;">
+  </a>
+  <a href="https://discord.com/users/839583595923898390">
+    <img src="https://img.shields.io/badge/ByNiteYT-5865F2?style=for-the-badge&logo=discord&logoColor=white" style="margin-right:5px;">
+  </a>
+  <a href="mailto:asiermartincaballero900@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
   <!-- 
 <p align="center">
 <a href="https://www.linkedin.com/in/arya-manjaramkar" target="blank"><img align="center" src="https://img.shields.io/badge/Arya Manjaramkar-0077B5?style=for-the-badge&logo=discord&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  
@@ -49,8 +60,28 @@
 <Br>
 <h1 align="center">Some of my Projects! 🎨</h1>
 <Br>
-[![Dreamwalker](https://github-readme-stats.vercel.app/api/pin/?username=byniteyt&repo=Dreamwalker-A-card_astrophic-journey&theme=tokyonight)](https://github.com/byniteyt/Dreamwalker-A-card_astrophic-journey)
- <!-- -->
+<h3>Dreamwalker: A card-astrophic journey</h3>
+<ul>
+  <li><b>Género:</b> Fantasía, acción</li>
+  <li><b>Descripción:</b> Tarea 2</li>
+  <li>
+    <b>Enlaces</b>
+      <table border="0">
+        <tr>
+          <td>
+            <a href="https://github.com/byniteyt/Dreamwalker-A-card_astrophic-journey" target="blank">
+              <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+            </a>
+          </td>
+        </tr>
+      </table>
+  </li>
+</ul>
+
+
+<!-- 
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=byniteyt&repo=Dreamwalker-A-card_astrophic-journey)](https://github.com/byniteyt/Dreamwalker-A-card_astrophic-journey)-->
+
 <Br>
 <hr>
 <Br>
