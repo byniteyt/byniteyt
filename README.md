@@ -1,39 +1,30 @@
-<h1 align="center">I'm <a href="https://github.com/byniteyt">Asier Martín<a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
+<!--
+<h1 align="center">I'm <a href="https://github.com/byniteyt">Asier Martín</a></h1>
+<Br>  -->
+<h1 align="center">Who am I❔</h1>
+I am a final-year student at Rey Juan Carlos University, in the Video Game Design and Development degree. I also like to work on personal projects and I participate in some GameJams.
 <Br>
-<h1>About Me! 😎</h1>
-  
-- 🔭 I’m currently working on a fantasy card game that deals with a child's likes and emotions
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+<h1 align="center">About Me🤔</h1>
+
+- 💻 I’m currently working on a fantasy card game that deals with a child's likes and emotions.
+- 📖 I’m currently learning about AI behaviour and making tutorials in a card game.
+- 🔎 I’m looking to collaborate on 3D games with a cartoon style.
+- 💡 Fun fact: I have pareidolia, so I tend to design elements by seeing almost any part, even in a simple stain.
+ <!--
+ - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 😄 Pronouns: he/his
-- ⚡ Fun fact: I have pareidolia, so I tend to design elements by seeing almost any part, even in a simple stain.
-   
+ -->  
 <hr>
 <Br>
 <h1 align="center">Get in Touch! 📬</h1>
 <Br>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288/">
-        <img src="https://img.shields.io/badge/asier--martin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://discord.com/users/839583595923898390">
-        <img src="https://img.shields.io/badge/ByNiteYT-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="mailto:asiermartincaballero900@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288" target="blank"><img align="center" src="https://img.shields.io/badge/Asier Martín-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  
+  <a href="mailto:asiermartincaballero900@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/asiermartincaballero900@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>    &nbsp;&nbsp;&nbsp;       
+  <a href="https://www.github.com/Aryagm" target="blank"><img align="center" src="https://img.shields.io/badge/Aryagm-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://discord.com/users/839583595923898390" target="blank"><img align="center" src="https://img.shields.io/badge/ByNiteYT-100000?style=for-the-badge&logo=discord&logoColor=white" /></a>
+</p>
   <!-- 
 <p align="center">
 <a href="https://www.linkedin.com/in/arya-manjaramkar" target="blank"><img align="center" src="https://img.shields.io/badge/Arya Manjaramkar-0077B5?style=for-the-badge&logo=discord&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  
@@ -44,7 +35,7 @@
 <Br>
 <hr>
 <Br>
-<h1 align="center">Skills I have! 🤸‍♂</h1>
+<h1 align="center">Skills I have! 🎓</h1>
 <Br>
   <!-- 
 |![](https://img.shields.io/badge/Machine%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/ML-Supervized%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/ML-Unsupervized%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/Web%20Scraping-red?style=for-the-badge)|![](https://img.shields.io/badge/Dashboards-red?style=for-the-badge)|
@@ -71,7 +62,8 @@
 <h3>Dreamwalker: A card-astrophic journey</h3>
 <ul>
   <li><b>Género:</b> Fantasía, acción</li>
-  <li><b>Descripción:</b> Tarea 2</li>
+  <li><b>Descripción:</b> A very imaginative but lonely boy decides to take a walk through the countryside pretending it's an adventure. What he doesn’t know is that this journey will end up leading him to a real fantasy trip, where all his likes and hobbies will come to life, and he’ll have to save each kingdom from the things he hates or fears the most.</li>
+  <li><b>Gameplay:</b> Creating a deck with cards that represent the characters, settings, and objects that appear throughout the story, the player must defeat the 'army' formed by the opponent by reducing the essence of hope (the life of this universe) to 0 or less</li>
   <li>
     <b>Enlaces</b>
       <table border="0">
