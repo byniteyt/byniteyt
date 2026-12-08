@@ -8,7 +8,7 @@ I am a final-year student at Rey Juan Carlos University, in the Video Game Desig
 
 - 💻 I’m currently working on a fantasy card game that deals with a child's likes and emotions.
 - 📖 I’m currently learning about AI behaviour and making tutorials in a card game.
-- 🔎 I’m looking to collaborate on 3D games with a cartoon style.
+- 🔎 I’m looking to collaborate on videogames with other people and learn and upgrade my skills.
 - 💡 Fun fact: I have pareidolia, so I tend to design elements by seeing almost any part, even in a simple stain.
  <!--
  - 🤔 I’m looking for help with ...
@@ -21,8 +21,9 @@ I am a final-year student at Rey Juan Carlos University, in the Video Game Desig
 <Br>
 <p align="center">
 <a href="https://www.linkedin.com/in/asier-mart%C3%ADn-caballero-050119288" target="blank"><img align="center" src="https://img.shields.io/badge/Asier Martín-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  
-  <a href="mailto:asiermartincaballero900@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/asiermartincaballero900@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>    &nbsp;&nbsp;&nbsp;       
-  <a href="https://www.github.com/Aryagm" target="blank"><img align="center" src="https://img.shields.io/badge/Aryagm-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:asiermartincaballero900@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/asiermartincaballero900@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>         
+ <br>
+  <a href="https://www.github.com/byniteyt" target="blank"><img align="center" src="https://img.shields.io/badge/byniteyt-100000?style=for-the-badge&logo=github&logoColor=white" /></a> &nbsp;&nbsp;&nbsp; 
   <a href="https://discord.com/users/839583595923898390" target="blank"><img align="center" src="https://img.shields.io/badge/ByNiteYT-100000?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
   <!-- 
@@ -35,18 +36,44 @@ I am a final-year student at Rey Juan Carlos University, in the Video Game Desig
 <Br>
 <hr>
 <Br>
-<h1 align="center">Skills I have! 🎓</h1>
+<h1 align="center">Skills I have 🎓</h1>
 <Br>
-  <!-- 
-|![](https://img.shields.io/badge/Machine%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/ML-Supervized%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/ML-Unsupervized%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/Web%20Scraping-red?style=for-the-badge)|![](https://img.shields.io/badge/Dashboards-red?style=for-the-badge)|
+<h2 align="center">Programming</h2>
+<Br>
+
+<div align="center">
+
+<table>
+<tr>
+<td><img src="https://img.shields.io/badge/AI%20Behaviour-orange?style=for-the-badge"></td>
+<td><img src="https://img.shields.io/badge/Assets%20Preloading-darkblue?style=for-the-badge"></td>
+<td><img src="https://img.shields.io/badge/Dialogue%20System-brightgreen?style=for-the-badge"></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/Persistence-grey?style=for-the-badge"></td>
+<td><img src="https://img.shields.io/badge/Shop%20System-red?style=for-the-badge"></td>
+<td><img src="https://img.shields.io/badge/And%20More!-yellow?style=for-the-badge"></td>
+</tr>
+</table>
+
+</div>
+
+<Br>
+<h2 align="center">Design</h2>
+<Br>
+<p align="center">
+ 
+|![](https://img.shields.io/badge/View%20Projection-brown?style=for-the-badge)|![](https://img.shields.io/badge/Assets%20Preloading-darkblue?style=for-the-badge)|![](https://img.shields.io/badge/ML-Unsupervized%20Learning-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/Persistence-grey?style=for-the-badge)|![](https://img.shields.io/badge/Dashboards-red?style=for-the-badge)|
 |---|---|---|---|---|
 |![](https://img.shields.io/badge/Data%20Science-blue?style=for-the-badge)|![](https://img.shields.io/badge/DS-Data%20Cleaning-blue?style=for-the-badge)|![](https://img.shields.io/badge/DS-Data%20Analysis-blue?style=for-the-badge)|![](https://img.shields.io/badge/DS-Data%20Visualization-blue?style=for-the-badge)|![](https://img.shields.io/badge/And%20More!-yellow?style=for-the-badge)|
-  
+
+</p>
+  <!--
   -->
 <Br>
 <hr>
 <Br>
-<h1 align="center">Tools I use! 🛠️</h1>
+<h1 align="center">Tools I use 🛠️</h1>
 <Br>
  <!-- 
 |![](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen)|![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)|![](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)|![](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white)|![](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)|
